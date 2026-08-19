@@ -20,7 +20,10 @@ struct MovieItemView: View {
             Text(movie.title)
                 .font(.title)
                 .bold()
+                .padding()
+                .multilineTextAlignment(.center)
         }
+        .listRowSeparator(.hidden)
     }
 }
 
